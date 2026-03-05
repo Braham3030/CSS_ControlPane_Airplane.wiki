@@ -17,5 +17,5 @@
 https://github.com/user-attachments/assets/5e77f150-b95b-4f86-82d5-c342ab5a0df7
 </details>
 
-
+* De komende tijd zullen er verschillende soorten control panel functies bij komen. De animatie voor die functies zullen ook toegevoegd worden. De animaties zijn handig, omdat de gebruiker zo een feedback terug krijgt.
 
