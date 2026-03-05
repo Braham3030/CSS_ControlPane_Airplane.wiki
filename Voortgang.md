@@ -10,3 +10,12 @@
 </details>
 
 * Ik heb gekozen om de control panel te doen, omdat ik animeren en transities interessant vindt om te doen en mij er nog dieper in wil verdiepen. Doordat ik veel interesse heb in de animaties en transities, heb ik ook verschillende animaties en transities toegepast aan de control panel. Zo animeren knoppen en bewegen sliders. Ook zijn er transities tussen elementen te vinden. 
+
+
+<details>
+<summary>Video website animaties en transities</summary>
+https://github.com/user-attachments/assets/5e77f150-b95b-4f86-82d5-c342ab5a0df7
+</details>
+
+
+
