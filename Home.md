@@ -1,1 +1,3 @@
-Welcome to the CSS_ControlPane_Airplane wiki!
+# Airplane control panel
+
+Control panel opdracht met verschillende animaties en interacties. 
