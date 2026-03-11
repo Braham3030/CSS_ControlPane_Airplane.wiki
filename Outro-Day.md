@@ -8,3 +8,7 @@
 ## Day 2
 
 * Gewerkt aan de eindopdracht. Code file gemaakt en html/css toegevoegd. Ook eerste stappen gemaakt met de controle panel. De control panel voor een vliegtuig is gedeeltelijk gemaakt met animaties en interacties erbij. Vandaag vooral de content toegevoegd en styling toegepast. 
+
+## Day 3
+
+* Gewerkt aan het design en de selectors rechtgezet. Image toegevoegd voor de achtergrond, de achtergrond moet ook dynamisch mee bewegen gebaseerd op wat de gebruiker in de cockpit uitvoert. Verder gewerkt aan de animaties voor de knoppen.
