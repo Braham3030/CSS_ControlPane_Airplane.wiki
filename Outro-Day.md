@@ -12,3 +12,7 @@
 ## Day 3
 
 * Gewerkt aan het design en de selectors rechtgezet. Image toegevoegd voor de achtergrond, de achtergrond moet ook dynamisch mee bewegen gebaseerd op wat de gebruiker in de cockpit uitvoert. Verder gewerkt aan de animaties voor de knoppen.
+
+## Day 4
+
+* Gewerkt aan de UI van de controle scherm. Hierbij heb ik met behulp van de achtergrond de cockpit in elkaar gezet met ramen erbij. Ook is het nu mogelijk om vooruit te komen, als de **throttle** naar voren gehaald wordt. Dit wordt gedaan door **calc** te gebruiken en zo de image een stukje in de y-as te verplaatsen. Hierdoor geeft het een effect van vooruit gaan. Ook is er nu te zien hoe hard het vliegtuig gaat in de cockpit screen. Deze is ook gekoppeld aan de **throttle** doormiddel van een **counter-reset**. Verder is er gewerkt aan de radar van het scherm naast de **throttle**. Deze beweegt in graden rond en geeft de status weer. Ook verdwijnt deze weer als er een andere scherm wordt geopend. Hier is verder ook in detail gekeken naar de styling ervan en ook naar de animatie.
