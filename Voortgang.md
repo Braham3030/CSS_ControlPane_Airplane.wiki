@@ -14,8 +14,16 @@
 
 <details>
 <summary>Video website animaties en transities</summary>
-https://github.com/user-attachments/assets/5e77f150-b95b-4f86-82d5-c342ab5a0df7
+[https://github.com/user-attachments/assets/5e77f150-b95b-4f86-82d5-c342ab5a0df7
 </details>
 
 * De komende tijd zullen er verschillende soorten control panel functies bij komen. De animatie voor die functies zullen ook toegevoegd worden. De animaties zijn handig, omdat de gebruiker zo een feedback terug krijgt.
 
+
+## 13 maart 2026
+
+* Ik heb deze week verder aan de controle panel gewerkt, ik heb naar de cockpit zelf gekeken en hierop gebaseerd de cockpit in elkaar gezet met de achtergrond van de **runway** erbij. Deze **runway** heb ik vervolgens dynamisch gekoppeld aan de **throttle**. Hoe harder de vliegtuig gaat, hoe meer verschuiving er ontstaat op de y-as van de achtergrond.
+
+* Er is een radar toegevoegd aan 1 van de schermen naast de **throttle**. Deze radar lijn beweegt in graden rond en geeft zo de status weer van de omgeving van het vliegtuig. Deze lijn verdwijnt als er een andere ***radio button*** gekozen wordt. De verdwijning en terug komen van de lijnen gebeurt met een animatie en een korte delay. Delay is gekozen, zodat de lijn niet ineens begint te bewegen in de ogen van de gebruiker. Met de delay begint de lijn ook netjes in het midden.
+
+* De **throttle** is aangesloten aan de **counter-reset**. De **counter-reset** laat de snelheidswaarde van het vliegtuig zien gebaseerd op de **throttle**. Hoe groter de waarde van de **throttle** hoe groter de snelheid zal zijn.
