@@ -12,3 +12,7 @@
 * [Horizon indicator](https://www.cfinotebook.net/notebook/avionics-and-instruments/attitude-indicator)
 
 * [Runway](http://globalaviation.cognitivenavigation.com/what-is-runway/)
+
+## Usefull sources
+
+* [The use of counter](https://www.google.com/search?q=How+to+count+the+numbers+in+a+range+and+display+it+with+css&oq=How+to+count+the+numbers+in+a+range+and+display+it+with+css&gs_lcrp=EgRlZGdlKgYIABBFGDkyBggAEEUYOTIKCAEQABiiBBiJBTIKCAIQABiiBBiJBTIKCAMQABiABBiiBDIHCAQQ6wcYQNIBCTE1MDIzajBqOagCALACAQ&sourceid=chrome&ie=UTF-8#fpstate=ive&vld=cid:1e84c8e5,vid:tnSzkAiiQ4w,st:0)
