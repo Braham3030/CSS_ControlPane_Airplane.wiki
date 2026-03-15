@@ -26,3 +26,7 @@
 ## Font usage
 
 * [Font](https://fonts.google.com/selection/embed)
+
+## Function usage
+
+* [max()](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/max)
