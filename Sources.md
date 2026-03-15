@@ -18,3 +18,11 @@
 ## Usefull sources
 
 * [The use of counter](https://www.google.com/search?q=How+to+count+the+numbers+in+a+range+and+display+it+with+css&oq=How+to+count+the+numbers+in+a+range+and+display+it+with+css&gs_lcrp=EgRlZGdlKgYIABBFGDkyBggAEEUYOTIKCAEQABiiBBiJBTIKCAIQABiiBBiJBTIKCAMQABiABBiiBDIHCAQQ6wcYQNIBCTE1MDIzajBqOagCALACAQ&sourceid=chrome&ie=UTF-8#fpstate=ive&vld=cid:1e84c8e5,vid:tnSzkAiiQ4w,st:0)
+
+## AI
+
+* [Nano_Banana_image_creation](https://gemini.google.com/share/2d7d59318b66)
+
+## Font usage
+
+* [Font](https://fonts.google.com/selection/embed)
