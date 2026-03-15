@@ -25,10 +25,11 @@ Verder heb ik gewerkt aan de interactie met verschillende knoppen. Het is nu mog
 
 Ook is er gewerkt aan de wiskundige kant van de css. Ik heb hierbij de "calc" functie vooral gebruikt om bijvoorbeeld korte dingen te laten berekenen zoals "100vh - 10em". Verder is de "calc" functie ook in combinatie met de "max" gebruikt. De max geeft laat de hoogste waarde door. De "-80" wordt hier gebruikt om een threshold vast te stellen op 80 procent van de "throttle" power. 
 
-<summary>
-<details>Bijvoorbeeld</details>
+
+<details>
+<summary>Bijvoorbeeld</summary>
 Als de "throttle" op een kracht zit van 20%, dan wordt daar 80% vanaf gehaald door de berekening. Hiermee kom je uit op -60% aan kracht. Uiteraard gaat de vliegtuig niet achteruit. De "0" voor de komma wordt dan de vervanger van de -60%. Dit komt doordat de "max" kijkt naar welke een grotere waarde heeft. In dit geval is 0 groter dan -60 en gebeurt er niks met de y coördinaten van de runway.
-</summary>
+</details>
 
 `    background-position-y: calc(var(--runway-y) + (max(0, var(--thrust) - 80) * var(--runway-speed)));
 `
