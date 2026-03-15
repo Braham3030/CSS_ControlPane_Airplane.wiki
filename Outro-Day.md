@@ -16,3 +16,20 @@
 ## Day 4
 
 * Gewerkt aan de UI van de controle scherm. Hierbij heb ik met behulp van de achtergrond de cockpit in elkaar gezet met ramen erbij. Ook is het nu mogelijk om vooruit te komen, als de **throttle** naar voren gehaald wordt. Dit wordt gedaan door **calc** te gebruiken en zo de image een stukje in de y-as te verplaatsen. Hierdoor geeft het een effect van vooruit gaan. Ook is er nu te zien hoe hard het vliegtuig gaat in de cockpit screen. Deze is ook gekoppeld aan de **throttle** doormiddel van een **counter-reset**. Verder is er gewerkt aan de radar van het scherm naast de **throttle**. Deze beweegt in graden rond en geeft de status weer. Ook verdwijnt deze weer als er een andere scherm wordt geopend. Hier is verder ook in detail gekeken naar de styling ervan en ook naar de animatie.
+
+## Day 5 (extra dagje)
+
+* Gewerkt aan de nesting en de @container gebruik. Ik heb de nesting gebruikt om netter de code te schrijven en goed bij elkaar te houden. De container heb ik gebruikt om de website schaalbaar te maken. Ook heb ik @mediagebruikt om de gehele alle elementen aan te spreken van het scherm. @media is vooral gebruikt om in de ":root" de variabele aan te passen op basis van scherm grootte. De @container is vooral handig om de elementen met verschillenden andere elementen te schalen. 
+
+Verder heb ik gewerkt aan de interactie met verschillende knoppen. Het is nu mogelijk om de cockpit engine aan te zetten. Hierbij is vervolgens te zien dat de lichten aan gaan en dat de panel te gebruiken is om op te stijgen. Verder is er een nieuwe plaatje gegenereerd door "nano banana" van google, omdat online geen goede afbeeldingen te vinden zijn die een goede lane panoramische view hebben vanuit de landingsbaan omhoog.
+
+Ook is er gewerkt aan de wiskundige kant van de css. Ik heb hierbij de "calc" functie vooral gebruikt om bijvoorbeeld korte dingen te laten berekenen zoals "100vh - 10em". Verder is de "calc" functie ook in combinatie met de "max" gebruikt. De max geeft laat de hoogste waarde door. De "-80" wordt hier gebruikt om een threshold vast te stellen op 80 procent van de "throttle" power. 
+
+<summary>
+<details>Bijvoorbeeld</details>
+Als de "throttle" op een kracht zit van 20%, dan wordt daar 80% vanaf gehaald door de berekening. Hiermee kom je uit op -60% aan kracht. Uiteraard gaat de vliegtuig niet achteruit. De "0" voor de komma wordt dan de vervanger van de -60%. Dit komt doordat de "max" kijkt naar welke een grotere waarde heeft. In dit geval is 0 groter dan -60 en gebeurt er niks met de y coördinaten van de runway.
+</summary>
+
+`    background-position-y: calc(var(--runway-y) + (max(0, var(--thrust) - 80) * var(--runway-speed)));
+`
+
