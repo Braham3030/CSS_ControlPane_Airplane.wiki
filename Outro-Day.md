@@ -34,3 +34,12 @@ Als de "throttle" op een kracht zit van 20%, dan wordt daar 80% vanaf gehaald do
 `    background-position-y: calc(var(--runway-y) + (max(0, var(--thrust) - 80) * var(--runway-speed)));
 `
 
+## Day 6
+
+* Gewerkt aan de animaties en de gehele UI van de cockpit. Ook meer schermen toegevoegd in de cockpit, deze schermen geven nu de informatie weer en kunnen ook van scherm veranderen met de (radio) knoppen.
+
+* Ik heb de gears toegevoegd aan de cockpit. Deze kan geklikt worden met animatie. De reden van de animatie is om te laten zien dat de gear naar beneden of naar boven gaat.
+
+* De nieuwe elementen zijn toegevoegd aan het licht aan en uit thema van de website. De cockpit wordt verlicht op het moment dat de engines van het vliegtuig aan gaan. 
+
+* Een aantal bugs opgelost, zoals de "throttle" knop die niet schaalt op basis van dragging. Ook waren er een aantal visuele bugs, zoals de "image" die te ver uit het scherm vliegt op het moment van scherm schalen. De "image" bug is opgelost door de "@container" aan te passen. En het schaal probleem voor de "throttle" is opgelost door de nesting aan te passen en selectoren goed recht te zetten.
