@@ -22,6 +22,7 @@
 ## AI
 
 * [Nano_Banana_image_creation](https://gemini.google.com/share/2d7d59318b66)
+* [Nano_Banana_images_screens](https://gemini.google.com/share/e4a03fcfe901)
 
 ## Font usage
 
