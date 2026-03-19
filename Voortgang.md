@@ -32,3 +32,13 @@ https://github.com/user-attachments/assets/ed8f5b98-0173-4cea-9f72-13d3310adcad
 * Er is een radar toegevoegd aan 1 van de schermen naast de **throttle**. Deze radar lijn beweegt in graden rond en geeft zo de status weer van de omgeving van het vliegtuig. Deze lijn verdwijnt als er een andere ***radio button*** gekozen wordt. De verdwijning en terug komen van de lijnen gebeurt met een animatie en een korte delay. Delay is gekozen, zodat de lijn niet ineens begint te bewegen in de ogen van de gebruiker. Met de delay begint de lijn ook netjes in het midden.
 
 * De **throttle** is aangesloten aan de **counter-reset**. De **counter-reset** laat de snelheidswaarde van het vliegtuig zien gebaseerd op de **throttle**. Hoe groter de waarde van de **throttle** hoe groter de snelheid zal zijn.
+
+## 19 maart 2026
+
+* Vanwege ziek zijn heb ik 1 voortgnangsgesprek gemist.
+
+* Ik letten op de id's en de titel moet ik ook beter stylen voor de cockpit. Ik heb een aantal goede animaties en interacties in de website zitten, ook is de nesting, @container en style queries goed toegepast. De code is goed gestructureerd.
+
+* De verbeterpunten zijn het toevoegen van 3D effecten, id's verwijderen en met selectoren verbeteren, thema switcher beter integreren in de webstie, de titel moet leuker en passender bij de cockpit.
+
+* Ik heb deze week gewerkt aan de nesting en het responsive maken van de website. Ook zijn er elementen aangepast en toegevoegd. 
