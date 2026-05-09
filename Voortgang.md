@@ -35,9 +35,9 @@ https://github.com/user-attachments/assets/ed8f5b98-0173-4cea-9f72-13d3310adcad
 
 ## 19 maart 2026
 
-* Vanwege ziek zijn heb ik 1 voortgnangsgesprek gemist.
+* Vanwege ziek zijn heb ik 1 voortgangsgesprek gemist.
 
-* Ik letten op de id's en de titel moet ik ook beter stylen voor de cockpit. Ik heb een aantal goede animaties en interacties in de website zitten, ook is de nesting, @container en style queries goed toegepast. De code is goed gestructureerd.
+* Ik moet op de id's gebruik letten, het stylen van elementen moet namelijk zonder id's. Ook de title moet een passende styling krijgen, die bij de thema past. Ik heb een aantal goede animaties en interacties in de website zitten, ook is de nesting, @container en style queries goed toegepast. De code is goed gestructureerd.
 
 * De verbeterpunten zijn het toevoegen van 3D effecten, id's verwijderen en met selectoren verbeteren, thema switcher beter integreren in de webstie, de titel moet leuker en passender bij de cockpit.
 
