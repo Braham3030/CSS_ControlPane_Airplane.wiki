@@ -43,3 +43,19 @@ Als de "throttle" op een kracht zit van 20%, dan wordt daar 80% vanaf gehaald do
 * De nieuwe elementen zijn toegevoegd aan het licht aan en uit thema van de website. De cockpit wordt verlicht op het moment dat de engines van het vliegtuig aan gaan. 
 
 * Een aantal bugs opgelost, zoals de "throttle" knop die niet schaalt op basis van dragging. Ook waren er een aantal visuele bugs, zoals de "image" die te ver uit het scherm vliegt op het moment van scherm schalen. De "image" bug is opgelost door de "@container" aan te passen. En het schaal probleem voor de "throttle" is opgelost door de nesting aan te passen en selectoren goed recht te zetten.
+
+## Day 7
+
+* Ik heb 1 voortgangsgesprek gemist, waardoor ik de opdracht moet inhalen. Wel heb ik feedback kunnen krijgen van de docent om verdere verbeteringen erin toe te passen. Zo heb ik als feedback gekregen, om 3d effecten te gebruiken. Hiermee wordt het effect gemaakt dat de controle panel op een controle tafel zit. De titel moet ook interactiever, door de thema te volgen. Ook was ik vergeten om de id gebruik geheel weg te halen, dit moet ook aangepast worden.
+
+## Day 8
+
+* Ik heb de feedback toegepast in mijn werk. Ik heb de id's weggehaald en vervangen door selectoren. Ook de titel is aangepast. Ik heb de 3D formatie toegepast en de titel, samen met de andere elementen, in 3D formaat gezet. De titel heb ik verder gestyled, waarbij ik de titel als een soort hanger boven in het scherm heb zitten. Deze begint te trillen op basis van de snelheid van het vliegtuig. Hoe sneller het vliegtuig, hoe meer beweging er plaats vindt titel.
+
+## Day 9
+
+* Titel verder rechtgezet en de elementen in 3D formaat geëxperimenteerd. Nu ook de theme switcher beter in terug laten komen. Hierbij veranderd de achtergrond in "rainbow runway". Ook de gehele cockpit krijgt de rainbow effect met zich mee, zodat het thema algeheel blijft.
+
+## Day 10
+
+* Finishing touches gedaan vandaag. Code opschoning en bugs oplossen. Ook heb ik de thema knop van plek veranderd, deze staat nu in de cockpit. Dit ook aan de hand van feedback. De reden hiervoor is dat de theme switcher ook een knop is en een interactie op het scherm aanpast. De control panel is hiervoor de juist plek.
